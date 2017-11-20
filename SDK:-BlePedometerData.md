@@ -19,15 +19,20 @@ It returns the time index of the pedometer data.
 In current SDK version, the index is started from 0 to 47, and the time interval is 30, which can be read by _getInterval()_. For example, index 0 means the pedometer data was recorded started from 00:00 to 00:30; index 1 means 00:30 to 01:00; index 47 means 23:30 to 24:00.
 
 ## _int getTotalStep()_
+It returns the total steps of the pedometer data, including walking and running.
 
 ## _int getRunStep()_
+It returns the total running steps of the pedometer data, which has been included in the value of _getTotalStep()_.
 
 # static methods
 
 Following static methods are used to convert steps to distance or calories.
 
 ## _float getDistance(int height, int steps)_
+It is used to convert the distance from user height and steps, where user height is unit in cm.
 
 ## _float getCalories(float distance, int weight)_
+It is used to convert the calories from user weight and distance, where user weight is unit in kg.
 
 ## _float getCalories(int height, int steps, int weight)_
+It is used to convert the calories from user height and weight, and steps, where user height and weight are unit in cm and kg respectively.
