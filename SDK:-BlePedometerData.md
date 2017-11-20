@@ -28,11 +28,11 @@ It returns the total running steps of the pedometer data, which has been include
 
 Following static methods are used to convert steps to distance or calories.
 
-## _float getDistance(int height, int steps)_
-It is used to convert the distance from user height and steps, where user height is unit in cm.
+## _float getDistance(int steps, int height)_
+It is used to convert the distance, unit in km, from user height and steps, where user height is unit in cm.
 
 ## _float getCalories(float distance, int weight)_
-It is used to convert the calories from user weight and distance, where user weight is unit in kg.
+It is used to convert the calories, unit in kcal, from user weight and distance, where user weight is unit in kg.
 
-## _float getCalories(int height, int steps, int weight)_
-It is used to convert the calories from user height and weight, and steps, where user height and weight are unit in cm and kg respectively.
+## _float getCalories(int steps, int height, int weight)_
+It is used to convert the calories, unit in kcal, from user height and weight, and steps, where user height and weight are unit in cm and kg respectively.
