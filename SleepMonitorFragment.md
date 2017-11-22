@@ -17,3 +17,7 @@ This method is called when the fragment is shown without BLE connection establis
 ### _Looper onGetLooper()_
 
 This method is used to get the looper for all handlers in the fragment.
+
+### _onResetSleepData()_
+
+This method is called when the button "RESET DATA ON WATCH" is clicked. This method is implemented in MainActivity, and it calls _mDemoBle.resetSleepMonitorData()_ to send a BLE command to watch to reset sleep monitor data.
